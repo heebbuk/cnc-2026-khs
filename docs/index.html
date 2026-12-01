@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 채우기: 탭 제목과 공유 설명 -->
+  <title>ㅎㅇ · 포트폴리오</title>
+  <meta name="description" content="반갑습니다">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 가운데 떠 있는 알약 모양 메뉴 -->
+  <nav class="pill-nav" aria-label="섹션 이동">
+    <a href="#about">소개</a>
+    <a href="#projects">프로젝트</a>
+    <button type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">🌙</button>
+  </nav>
+
+  <main class="wrap">
+    <!-- 첫 화면: 크기가 다른 스티커 타일을 붙인 그리드 -->
+    <section class="bento" aria-label="첫 화면">
+      <div class="tile tile-name">
+        <p class="hi">안녕하세요!</p>
+        <!-- 채우기: 이름 -->
+        <h1>ㅎㅇ</h1>
+      </div>
+      <div class="tile tile-lead">
+        <!-- 채우기: 한 줄 소개 -->
+        <p>반갑습니다</p>
+      </div>
+      <div class="tile tile-emoji" aria-hidden="true">✨</div>
+      <div class="tile tile-field">
+        <span class="tile-label">전공·관심</span>
+        <!-- 채우기: 전공·관심 분야 -->
+        <strong>컴퓨터공학과</strong>
+      </div>
+      <a class="tile tile-cta" href="#projects">프로젝트 보러 가기 →</a>
+    </section>
+
+    <!-- 소개 -->
+    <section class="section" id="about">
+      <h2>소개</h2>
+      <!-- 채우기: 내가 준 정보로 2~3문장 -->
+      <p class="about">안녕하세요, ㅎㅇ입니다. 컴퓨터공학과입니다.</p>
+    </section>
+
+    <!-- 프로젝트: 색이 번갈아 바뀌는 큰 스티커 카드 -->
+    <section class="section" id="projects">
+      <h2>프로젝트</h2>
+      <div class="cards">
+        <!-- 프로젝트 카드 시작: 이 블록을 복사해 아래에 붙이면 카드가 추가됩니다 -->
+        <article class="card">
+          <h3>포트폴리오 사이트</h3>
+          <p>ㅎㅇ의 포트폴리오 사이트입니다.</p>
+          <a class="card-link" href="./">사이트 보기</a>
+        </article>
+        <!-- 프로젝트 카드 끝 -->
+
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
